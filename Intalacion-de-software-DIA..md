@@ -46,3 +46,16 @@
 ![](https://github.com/eleningoes/Deberes/blob/master/Nueva%20imagen%20de%20mapa%20de%20bits%20(9).bmp)
 
 ***
+
+
+
+## ¿Que es el software DIA? ##
+### DIA es una aplicación informática para crear diagramas y mapas conceptuales. Se trata de una aplicación de código abierto desarrollada como parte del Proyecto GNOME. Como todas las aplicaciones del Proyecto GNOME, DIA es un programa intuitivo y ligero, que pone el acento en la simplicidad y la eficiencia. Para utilizarlo no se requiere ni un ordenador potente ni grandes conocimientos técnicos.
+
+## ¿Que nos permite DIA? ##
+### Nos permite crear una gran variedad de mapas y diagramas: diagramas de flujo, circuitos eléctricos, puzles, redes, cronogramas, etc. ###
+### Facilita al usuario la personalización de sus trabajos. ###
+### Permite exportar los archivos a distintos formatos. ###
+
+
+
