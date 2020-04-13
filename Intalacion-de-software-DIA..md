@@ -5,6 +5,7 @@
 
 ## Como instalar el software DIA ##
 ### Primero ingresamos a la siguiente pagina http://dia-installer.de/shapes/UML/index.html.es o buscamos descargar DIA en el buscador. ###
+
 ![](https://raw.githubusercontent.com/eleningoes/Deberes/master/Nueva%20imagen%20de%20mapa%20de%20bits.bmp?token=ANLPYW7J2FBSHM2SKJ6OM5C6SSNYO)
 
 ***
